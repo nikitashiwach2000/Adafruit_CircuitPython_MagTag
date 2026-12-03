@@ -168,7 +168,7 @@ class Peripherals:
         return not self.buttons[3].value
 
     @property
-    def button_e_pressed(self) -> bool:
+    def button_boot_pressed(self) -> bool:
         """
         Return whether Button E is pressed
         """
